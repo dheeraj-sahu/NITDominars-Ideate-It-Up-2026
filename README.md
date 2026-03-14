@@ -4,7 +4,6 @@
 
 [![Ideate It Up 2026](https://img.shields.io/badge/Hackathon-Ideate%20It%20Up%202026-red)](https://unstop.com/)
 [![Team](https://img.shields.io/badge/Team-NITDominars-blue)](https://github.com)
-[![Problem Statement](https://img.shields.io/badge/Challenge-AI%20in%20Consumer%20Experiences-green)](https://github.com)
 
 > Developed by **Team NITDominars** for Ideate It Up - 2026 (Innerve 2026, IGDTUW)
 
@@ -12,7 +11,7 @@
 
 ## Problem Statement
 
-**Challenge #7: AI in Consumer Experiences**
+**PS-05 : Secure & Scalable Digital Platforms**
 
 Traditional personal finance management apps face three critical challenges:
 
